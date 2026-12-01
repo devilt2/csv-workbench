@@ -1,0 +1,6 @@
+{
+  "name": "PySheet CSV",
+  "description": "CSV file manager and spreadsheet workbench for creating, importing, editing, sorting, filtering, and exporting RFC-4180 CSV datasets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
